@@ -1,0 +1,9 @@
+[package]
+name = "sha256-stream"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hannah M."]
+license = "MIT"
+description = "Streaming SHA-256 CLI that hashes files and stdin in fixed-size chunks"
+
+[dependencies]
